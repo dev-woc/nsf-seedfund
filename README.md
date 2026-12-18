@@ -18,6 +18,14 @@ from, and `docs/DEADLINES.md` / `docs/APPLICANT_CHECKLIST.md` once filed.
 - `docs/APPLICANT_CHECKLIST.md` — SAM.gov / SBIR Company Registry / PI-eligibility steps.
 - `scripts/` — small Python scripts (NSF Awards API pulls), output to `docs/data/`.
 
+## Checks
+
+CI (`.github/workflows/ci.yml`) runs on every push to `main` and every pull request:
+
+- `python scripts/check_md_links.py` — Markdown links resolve to real files.
+- `python scripts/check_pitch_limits.py` — pitch drafts stay within NSF's section char limits.
+- `pytest -q` — unit tests for both checkers.
+
 ## Ground rules
 
 - No invented award data, deadlines, or numbers — every factual claim cites a source URL.
