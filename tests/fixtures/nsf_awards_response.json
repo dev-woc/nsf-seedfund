@@ -1,0 +1,72 @@
+{
+  "response": {
+    "award": [
+      {
+        "id": "0000001",
+        "agency": "NSF",
+        "awardAgencyCode": "4900",
+        "awardee": "EXAMPLE AWARDEE INC.",
+        "awardeeAddress": "123 Example St",
+        "awardeeCity": "Exampleville",
+        "awardeeCountryCode": "US",
+        "awardeeName": "Example Awardee Inc.",
+        "awardeePhone": "5555550100",
+        "awardeeStateCode": "XX",
+        "awardeeZipCode": "000000000",
+        "date": "02/01/2025",
+        "estimatedTotalAmt": "305000",
+        "expDate": "01/31/2026",
+        "fundProgramName": "SBIR Phase I",
+        "fundsObligated": ["FY 2025 = $305,000.00"],
+        "fundsObligatedAmt": "305000",
+        "id2": "ignored",
+        "pi": ["Example PI pi@example.com"],
+        "piEmail": "pi@example.com",
+        "piFirstName": "Example",
+        "piLastName": "PI",
+        "poEmail": "po@example.gov",
+        "poName": "Example PO",
+        "poPhone": "5555550199",
+        "program": "ARTIFICIAL INTELLIGENCE",
+        "startDate": "02/01/2025",
+        "title": "SBIR Phase I: Example Project One",
+        "transType": "Standard Grant"
+      },
+      {
+        "id": "0000002",
+        "agency": "NSF",
+        "awardAgencyCode": "4900",
+        "awardee": "ANOTHER EXAMPLE LLC",
+        "awardeeAddress": "456 Example Ave",
+        "awardeeCity": "Sampletown",
+        "awardeeCountryCode": "US",
+        "awardeeName": "Another Example LLC",
+        "awardeePhone": "5555550200",
+        "awardeeStateCode": "YY",
+        "awardeeZipCode": "000000001",
+        "date": "03/15/2025",
+        "estimatedTotalAmt": null,
+        "expDate": "02/28/2026",
+        "fundProgramName": "SBIR Phase I",
+        "fundsObligated": ["FY 2025 = $0.00"],
+        "fundsObligatedAmt": "0",
+        "pi": ["Second PI second.pi@example.com"],
+        "piEmail": "second.pi@example.com",
+        "piFirstName": "Second",
+        "piLastName": "PI",
+        "poEmail": "po2@example.gov",
+        "poName": "Example PO Two",
+        "poPhone": "5555550299",
+        "program": "MACHINE LEARNING",
+        "startDate": "03/15/2025",
+        "title": "SBIR Phase I: Example Project Two",
+        "transType": "Standard Grant"
+      }
+    ],
+    "metadata": {
+      "offset": 0,
+      "rpp": 25,
+      "totalCount": 2
+    }
+  }
+}
