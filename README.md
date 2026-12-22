@@ -24,7 +24,7 @@ CI (`.github/workflows/ci.yml`) runs on every push to `main` and every pull requ
 
 - `python scripts/check_md_links.py` — Markdown links resolve to real files.
 - `python scripts/check_pitch_limits.py` — pitch drafts stay within NSF's section char limits.
-- `pytest -q` — unit tests for both checkers.
+- `pytest -q` — unit tests for the checkers and the award-data fetch script.
 
 ## Ground rules
 
