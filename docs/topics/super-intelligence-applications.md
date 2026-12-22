@@ -24,9 +24,18 @@ applications, industrial applications, for resilience or for the further deploym
 and application of tools." (https://seedfund.nsf.gov/topics/super-intelligence-a/)
 
 **Sub-topics:** the topic page has a "Sub-Topics" heading, but no sub-topic entries
-were retrievable when we checked it on 2026-12-22. We cannot say what, if anything,
-NSF lists under this topic beyond the text quoted above.
-(https://seedfund.nsf.gov/topics/super-intelligence-a/)
+were retrievable when we checked it on 2026-12-22. We rechecked both the topic page
+and the What We Fund page on 2026-12-22; neither showed sub-topics for this topic
+(https://seedfund.nsf.gov/topics/super-intelligence-a/,
+https://seedfund.nsf.gov/what-we-fund/). We cannot say what, if anything, NSF lists
+under this topic beyond the text quoted above.
+
+NSF's PDF marked "For proposals due in 2023"
+(https://seedfund.nsf.gov/assets/files/applicants/combined-topics.pdf) predates this
+topic name — its topic list (page 2) has no "Super Intelligence" topic, only
+"Artificial Intelligence (AI)" (page 7). We found nothing from NSF mapping that
+PDF's AI sub-topics to the current Super Intelligence Applications topic, so we do
+not use them here.
 
 ## Funded comparables
 
@@ -57,10 +66,14 @@ write-up ([../RESEARCH.md](../RESEARCH.md)).
 
 - NSF's sub-topic list for this page could not be retrieved, so we do not know what
   sub-topics (if any) NSF lists here.
-- For the **streetball** angle specifically: an NSF Awards API keyword search
-  (terms: sports, athletes, basketball; SBIR Phase I, since 2023) returned six
-  awards, and none of them has a title about video or player tracking. We have no
-  confirmed NSF precedent for a sports-video-tracking Phase I award under any topic.
+- For the **streetball** angle specifically: an NSF Awards API keyword search —
+  keywords `(sports OR athletes OR basketball)`, `fundProgramName="SBIR Phase I"`,
+  `dateStart=01/01/2023`, fetched 2026-12-22 — returned six awards (`totalCount`
+  6): 2604938, 2537730, 2507259, 2430370, 2304353, 2302195. URL:
+  https://api.nsf.gov/services/v1/awards.json?fundProgramName=%22SBIR+Phase+I%22&rpp=25&offset=0&keyword=%28sports+OR+athletes+OR+basketball%29&dateStart=01%2F01%2F2023
+  None of these six has a title about parking, video or player tracking. This
+  search found no confirmed NSF precedent for a sports-video-tracking Phase I
+  award under any topic.
 - The 2528099 comparable above is a loose analogue (garment/body reconstruction, not
   sports tracking) — treat it as showing the "3D reconstruction from phone video" R&D
   pattern is fundable, not as a direct precedent for streetball's subject matter.
@@ -70,5 +83,7 @@ write-up ([../RESEARCH.md](../RESEARCH.md)).
 - https://seedfund.nsf.gov/topics/super-intelligence-a/
 - https://www.nsf.gov/funding/opportunities/small-business-innovation-research-small-business-technology/nsf26-510/solicitation
 - https://seedfund.nsf.gov/what-we-fund/
+- https://seedfund.nsf.gov/assets/files/applicants/combined-topics.pdf
+- https://api.nsf.gov/services/v1/awards.json?fundProgramName=%22SBIR+Phase+I%22&rpp=25&offset=0&keyword=%28sports+OR+athletes+OR+basketball%29&dateStart=01%2F01%2F2023
 - [../data/sbir-phase1-ai-software-2025-2026.json](../data/sbir-phase1-ai-software-2025-2026.json)
 - [../RESEARCH.md](../RESEARCH.md) (section 4)
